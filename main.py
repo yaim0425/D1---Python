@@ -43,11 +43,14 @@ def main():
         keys = pygame.key.get_pressed()
         ship.handle_input(keys)
 
+        # Borrar pantalla
         screen.fill(BACKGROUND_COLOR)
 
+        # Posición central del chunk donde está la nave
         ship_cx = ship.gx // CHUNK_SIZE
         ship_cy = ship.gy // CHUNK_SIZE
 
+        # Dibujar chunks alrededor de la nave
         for dy in range(-VIEW_DISTANCE, VIEW_DISTANCE + 1):
             for dx in range(-VIEW_DISTANCE, VIEW_DISTANCE + 1):
                 cx = ship_cx + dx
@@ -60,11 +63,14 @@ def main():
                 for asteroid in chunk.asteroids:
                     asteroid.draw(screen, camera, ship, cx, cy)
 
+        # Dibujar nave
         ship.draw(screen, camera)
 
+        # Dibujar información debug
         if show_debug:
             draw_hud(screen, camera, ship, font, clock.get_fps())
 
+        # Actualizar pantalla
         pygame.display.flip()
         clock.tick(FPS)
 
