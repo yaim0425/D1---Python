@@ -1,23 +1,23 @@
 import pygame
 import numpy as np
 from config import *
+from pos import Pos
 
 class Ship:
     def __init__(self):
         # Posición en grilla global
-        self.gx = 0
-        self.gy = 0
+        self.position = Pos()
+        self.chunk = Pos()
 
-        self.speed = MOVE_SPEED
         self.direction = DIR_UP
         self.tick_counter = 0
 
         # Forma base (mirando ARRIBA)
-        self.base_shape = np.array([
-            [0, 0, 1, 0, 0],
-            [0, 1, 1, 1, 0],
-            [1, 1, 1, 1, 1]
-        ])
+            self.base_shape = np.array([
+                [0, 0, 1, 0, 0],
+                [0, 1, 1, 1, 0],
+                [1, 1, 1, 1, 1]
+            ])
 
     # =============================
     # Rotaciones por matriz
