@@ -1,6 +1,7 @@
 import pygame
 import sys
-from config import SCREEN_WIDTH, SCREEN_HEIGHT, FPS, BLACK, ZOOM_STEP
+from config import *
+# from config import SCREEN_WIDTH, SCREEN_HEIGHT, FPS, BLACK, ZOOM_STEP
 from grid import Grid
 from camera import Camera
 from player import Player

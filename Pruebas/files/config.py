@@ -21,7 +21,7 @@ ITEM_COLOR = (255, 215, 0)      # Dorado
 
 # Grid
 GRID_COLOR = (40, 40, 40)
-DRAW_GRID = False  # Ocultar la grilla
+DRAW_GRID = True  # Ocultar la grilla
 
 # Zoom
 DEFAULT_ZOOM = 1.0

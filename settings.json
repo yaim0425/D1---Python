@@ -1,0 +1,259 @@
+{
+  "colors": {
+    "background": [
+      0,
+      0,
+      0
+    ],
+    "enemy": [
+      220,
+      30,
+      30
+    ],
+    "player": [
+      30,
+      220,
+      30
+    ],
+    "positive": [
+      30,
+      220,
+      30
+    ],
+    "negative": [
+      0,
+      40,
+      30
+    ],
+    "neutral": [
+      160,
+      160,
+      160
+    ],
+    "info": [
+      255,
+      60,
+      220
+    ],
+    "grid": [
+      35,
+      35,
+      35
+    ]
+  },
+  "controls": {
+    "move_up": [
+      {
+        "type": "key",
+        "value": 119
+      },
+      {
+        "type": "key",
+        "value": 1073741906
+      }
+    ],
+    "move_down": [
+      {
+        "type": "key",
+        "value": 115
+      },
+      {
+        "type": "key",
+        "value": 1073741905
+      }
+    ],
+    "move_left": [
+      {
+        "type": "key",
+        "value": 97
+      },
+      {
+        "type": "key",
+        "value": 1073741904
+      }
+    ],
+    "move_right": [
+      {
+        "type": "key",
+        "value": 100
+      },
+      {
+        "type": "key",
+        "value": 1073741903
+      }
+    ],
+    "fire": [
+      {
+        "type": "key",
+        "value": 32
+      },
+      {
+        "type": "mouse",
+        "value": 1
+      }
+    ],
+    "confirm": [
+      {
+        "type": "key",
+        "value": 102
+      },
+      {
+        "type": "key",
+        "value": 13
+      }
+    ],
+    "zoom_in": [
+      {
+        "type": "mouse_wheel",
+        "value": 1
+      },
+      {
+        "type": "key",
+        "value": 61
+      }
+    ],
+    "zoom_out": [
+      {
+        "type": "mouse_wheel",
+        "value": -1
+      },
+      {
+        "type": "key",
+        "value": 45
+      }
+    ],
+    "zoom_reset": [
+      {
+        "type": "key_combo",
+        "value": [
+          1073742048,
+          48
+        ]
+      },
+      null
+    ],
+    "show_fps": [
+      {
+        "type": "key",
+        "value": 1073741885
+      },
+      null
+    ],
+    "show_grid": [
+      {
+        "type": "key",
+        "value": 1073741886
+      },
+      null
+    ],
+    "entity_menu": [
+      {
+        "type": "key",
+        "value": 101
+      },
+      null
+    ],
+    "exit_menu": [
+      {
+        "type": "key",
+        "value": 27
+      },
+      null
+    ],
+    "switch_entity": [
+      {
+        "type": "key",
+        "value": 9
+      },
+      null
+    ],
+    "action_scroll_prev": [
+      {
+        "type": "key_combo",
+        "value": [
+          1073742048,
+          -1
+        ]
+      },
+      null
+    ],
+    "action_scroll_next": [
+      {
+        "type": "key_combo",
+        "value": [
+          1073742048,
+          1
+        ]
+      },
+      null
+    ],
+    "action_1": [
+      {
+        "type": "key",
+        "value": 49
+      },
+      null
+    ],
+    "action_2": [
+      {
+        "type": "key",
+        "value": 50
+      },
+      null
+    ],
+    "action_3": [
+      {
+        "type": "key",
+        "value": 51
+      },
+      null
+    ],
+    "action_4": [
+      {
+        "type": "key",
+        "value": 52
+      },
+      null
+    ],
+    "action_5": [
+      {
+        "type": "key",
+        "value": 53
+      },
+      null
+    ],
+    "action_6": [
+      {
+        "type": "key",
+        "value": 54
+      },
+      null
+    ],
+    "action_7": [
+      {
+        "type": "key",
+        "value": 55
+      },
+      null
+    ],
+    "action_8": [
+      {
+        "type": "key",
+        "value": 56
+      },
+      null
+    ],
+    "action_9": [
+      {
+        "type": "key",
+        "value": 57
+      },
+      null
+    ]
+  },
+  "language": "es",
+  "sfx_volume": 0.8,
+  "music_volume": 0.5,
+  "autosave_minutes": 15,
+  "fullscreen": false
+}
