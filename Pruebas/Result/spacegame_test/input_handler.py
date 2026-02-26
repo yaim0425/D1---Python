@@ -144,7 +144,10 @@ class InputHandler:
             e = game.controlled_entity
             if e and game.hud:
                 act = game.hud.get_active_action()
-                if act: act.execute(e, game)
+                # Never trigger menu-open actions via mouse click
+                from ui.hud import OpenMenuAction, ExitMenuAction
+                if act and not isinstance(act, (OpenMenuAction, ExitMenuAction)):
+                    act.execute(e, game)
 
         elif at == ActionType.SWITCH_ENTITY:
             pg = next((g for g in game.groups if g.group_id == GROUP_PLAYER), None)

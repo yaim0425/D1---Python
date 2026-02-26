@@ -40,6 +40,7 @@ class Explosion(Entity):
             if dmg > 0: self._damage_at(wx, wy, dmg, game)
 
     def _damage_at(self, wx, wy, dmg, game):
+        if game is None: return
         for ent in game.ships + game.shipyards + game.asteroids:
             if not ent.alive: continue
             for tx, ty, sx, sy in ent.get_tiles():

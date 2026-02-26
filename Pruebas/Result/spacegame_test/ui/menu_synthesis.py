@@ -56,6 +56,13 @@ class SynthesisMenu:
         self._sel_slot  = None   # (dr,dc) selected slot
         self._sel_mod   = None   # ModuleType string to place
 
+        # Click-rect lists — populated on first draw of each tab
+        self._slot_rects    = []
+        self._modtype_rects = []
+        self._synth_rects   = []
+        self._decomp_rects  = []
+        self._upg_rects     = []
+
     # ── Close ─────────────────────────────────────────────
     def _close(self):
         from game_state import State

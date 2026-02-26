@@ -111,11 +111,15 @@ class NewGameMenu(MenuBase):
         from world.world import World
         from ui.hud import HUD
         g=self.game
-        g.ship_name  = self.name_input.text or "Explorer"
-        g.seed       = self.seed_val
-        g.difficulty = DIFFS[self.diff_idx]
-        g.save_name  = g.ship_name.replace(" ","_")
+        ship_name  = self.name_input.text or "Explorer"
+        seed       = self.seed_val
+        difficulty = DIFFS[self.diff_idx]
+        save_name  = ship_name.replace(" ","_")
         g.reset_session()
+        g.ship_name  = ship_name
+        g.seed       = seed
+        g.difficulty = difficulty
+        g.save_name  = save_name
         g.world=World(g.seed,g.difficulty)
         g.world.setup_groups(g)
         g.world.ensure_generated(0,0,g)

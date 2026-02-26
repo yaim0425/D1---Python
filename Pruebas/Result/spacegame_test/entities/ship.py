@@ -227,13 +227,14 @@ class Ship(Entity, IDestructible, ICollidable):
     # ── Draw ──────────────────────────────────────────────
     def draw(self, surface, camera):
         import pygame
+        from game_state import game
         tp = camera.tile_px
         for (dr, dc), mod in self.module_grid.items():
             rdx, rdy = self._rot(dr, dc)
             sx, sy = camera.world_to_screen(self.sector_x, self.sector_y,
                                             self.pos_x + rdx, self.pos_y + rdy)
             if not camera.on_screen(sx, sy, tp): continue
-            mod.draw_tile(surface, sx, sy, tp, None)
+            mod.draw_tile(surface, sx, sy, tp, game)
 
         # Direction arrow dot
         fdx, fdy = DIR_DELTA[self.direction]

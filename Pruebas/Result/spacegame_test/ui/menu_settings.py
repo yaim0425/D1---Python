@@ -3,7 +3,7 @@ ui/menu_settings.py - Settings menu with 3 tabs: Colors, Controls, Other.
 """
 from __future__ import annotations
 import pygame
-from localization import t, set_language, LANGUAGES
+from localization import t, set_language, available_languages, language_display_name
 from ui.widgets import Button, TabBar, Slider, ColorPicker, TextInput
 from constants import FONT_NAME
 
@@ -52,10 +52,15 @@ class SettingsMenu:
         ]
         self._remap_slot  = None   # (action, slot_index) waiting for key press
         self._ctrl_scroll = 0
+        self._ctrl_rects  = []     # populated on first draw
 
         # ── Other tab ────────────────────────────────────
         oy = 140
-        self._lang_idx = LANGUAGES.index(s.language) if s.language in LANGUAGES else 0
+        self._langs = available_languages()   # live list from lang/*.json
+        cur_lang = s.language if s.language in self._langs else (self._langs[0] if self._langs else "en")
+        self._lang_idx   = self._langs.index(cur_lang) if cur_lang in self._langs else 0
+        self._orig_lang  = cur_lang              # to detect change on Apply
+        self._orig_fs    = s.fullscreen          # to detect change on Apply
         self._btn_lang_l = Button(pygame.Rect(w//2-80, oy,    26, 26), "<", font=self._fs,
                                   on_click=self._lang_prev,
                                   color_bg=(35,50,75), color_hover=(65,90,140))
@@ -75,6 +80,7 @@ class SettingsMenu:
         self._btn_fs_r = Button(pygame.Rect(w//2+54, oy+170, 26, 26), ">", font=self._fs,
                                 on_click=self._fs_next,
                                 color_bg=(35,50,75), color_hover=(65,90,140))
+        self._restart_pending = False   # shown after apply needs restart
 
         # Apply / back buttons
         self.btn_apply = Button(pygame.Rect(w//2+50, h-60, 130, 36), t("btn_apply"),
@@ -85,26 +91,51 @@ class SettingsMenu:
                                 color_bg=(35,35,55), color_hover=(65,65,110))
 
     # ── Language / fullscreen helpers ─────────────────────
-    def _lang_prev(self): self._lang_idx = (self._lang_idx-1) % len(LANGUAGES)
-    def _lang_next(self): self._lang_idx = (self._lang_idx+1) % len(LANGUAGES)
+    def _lang_prev(self): self._lang_idx = (self._lang_idx-1) % max(len(self._langs),1)
+    def _lang_next(self): self._lang_idx = (self._lang_idx+1) % max(len(self._langs),1)
     def _fs_prev(self):   self._fs_idx   = (self._fs_idx-1) % 2
     def _fs_next(self):   self._fs_idx   = (self._fs_idx+1) % 2
 
     # ── Apply / back ──────────────────────────────────────
     def _apply(self):
+        import sys, os
         s = self.game.settings
-        # Colors
+
+        # ── Always-safe changes (no restart needed) ────────
         for ck, picker in self._pickers:
             s.colors[ck] = list(picker.color)
-        # Other
-        s.language        = LANGUAGES[self._lang_idx]
-        s.sfx_volume      = self._sfx_slider.value
-        s.music_volume    = self._music_slider.value
-        s.autosave_minutes= int(self._auto_slider.value)
-        s.fullscreen      = (self._fs_idx == 0)
-        set_language(s.language)
+        s.sfx_volume       = self._sfx_slider.value
+        s.music_volume     = self._music_slider.value
+        s.autosave_minutes = int(self._auto_slider.value)
+
+        # ── Changes that require restart ───────────────────
+        new_lang = self._langs[self._lang_idx] if self._langs else "en"
+        new_fs   = (self._fs_idx == 0)
+        needs_restart = (new_lang != self._orig_lang or new_fs != self._orig_fs)
+
+        s.language   = new_lang
+        s.fullscreen = new_fs
         s.save()
-        self.game.add_notification(t("saved"), 120)
+
+        if needs_restart:
+            self._restart_pending = True
+            self.game.add_notification(t("restarting"), 999)
+            # Flush display so user sees the message briefly
+            try:
+                import pygame as _pg
+                _pg.display.flip()
+                _pg.time.delay(600)
+            except Exception:
+                pass
+            # Restart the process with the same arguments
+            try:
+                os.execv(sys.executable, [sys.executable] + sys.argv)
+            except Exception:
+                # execv not available (Windows edge case) — exit and let user relaunch
+                self.game.running = False
+        else:
+            set_language(s.language)
+            self.game.add_notification(t("saved"), 120)
 
     def _back(self):
         self.game.state = self.back_state
@@ -253,12 +284,24 @@ class SettingsMenu:
     def _draw_other(self, surface, g, ic, wc):
         w, h = g.screen_width, g.screen_height
         oy   = 140
+
+        # Language display name from JSON
+        lang_code = self._langs[self._lang_idx] if self._langs else "en"
+        lang_label = language_display_name(lang_code)
+        # Annotate if it differs from current (restart needed)
+        if lang_code != self._orig_lang:
+            lang_label += "  *"
+
+        fs_label = t("opt_fullscreen") if self._fs_idx == 0 else t("opt_windowed")
+        if (self._fs_idx == 0) != self._orig_fs:
+            fs_label += "  *"
+
         items = [
-            (t("set_language"),  oy,     LANGUAGES[self._lang_idx].upper()),
+            (t("set_language"),  oy,     lang_label),
             (t("set_sfx"),       oy+50,  None),
             (t("set_music"),     oy+90,  None),
             (t("set_autosave"),  oy+130, None),
-            (t("set_window"),    oy+170, t("opt_fullscreen") if self._fs_idx==0 else t("opt_windowed")),
+            (t("set_window"),    oy+170, fs_label),
         ]
         for lbl, y, val in items:
             ls = self._fs.render(lbl, True, ic)
@@ -272,3 +315,16 @@ class SettingsMenu:
         self._music_slider.draw(surface)
         self._auto_slider.draw(surface)
         self._btn_fs_l.draw(surface);  self._btn_fs_r.draw(surface)
+
+        # Restart warning
+        needs_restart = (lang_code != self._orig_lang or
+                         (self._fs_idx == 0) != self._orig_fs)
+        if needs_restart:
+            warn = self._fs.render("*  " + t("restart_required"), True, g.settings.color("negative"))
+            surface.blit(warn, (w//2 - warn.get_width()//2, oy + 215))
+
+        # Available languages hint
+        hint = self._fs.render(
+            f"{len(self._langs)} language(s) found in lang/",
+            True, (70, 70, 90))
+        surface.blit(hint, (w//2 - hint.get_width()//2, h - 100))

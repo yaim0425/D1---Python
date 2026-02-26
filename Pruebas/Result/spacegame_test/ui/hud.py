@@ -168,26 +168,29 @@ class HUD:
         self._active_idx: int  = 0
 
     def rebuild_actions(self, entity, game):
-        """Build action list based on what modules the entity has."""
-        self._actions = [ExitMenuAction(), OpenMenuAction()]
-        if entity is None: return
-        if entity.get_modules_of_type(ModuleType.CANNON) or \
-           entity.get_modules_of_type(ModuleType.PLASMA_CANNON):
-            self._actions.append(FireAction())
-        if entity.get_modules_of_type(ModuleType.MISSILE) or \
-           entity.get_modules_of_type(ModuleType.PLASMA_MISSILE):
-            self._actions.append(MissileAction())
-        if entity.get_modules_of_type(ModuleType.MINE_LAYER):
-            self._actions.append(MineAction())
-        if entity.get_modules_of_type(ModuleType.PROBE_LAUNCHER):
-            self._actions.append(ProbeAction())
-        if entity.get_modules_of_type(ModuleType.CAMOUFLAGE):
-            self._actions.append(CloakAction())
-        upg = getattr(entity, "upgrades", {})
-        if upg.get("jumps", 0) > 0:
-            self._actions.append(JumpAction())
-        self._active_idx = min(self._active_idx, max(0, len(self._actions)-1))
-        for a in self._actions: a.tick()
+        """Build action list. Combat actions first; menu shortcuts at the end."""
+        combat = []
+        if entity is not None:
+            if entity.get_modules_of_type(ModuleType.CANNON) or \
+               entity.get_modules_of_type(ModuleType.PLASMA_CANNON):
+                combat.append(FireAction())
+            if entity.get_modules_of_type(ModuleType.MISSILE) or \
+               entity.get_modules_of_type(ModuleType.PLASMA_MISSILE):
+                combat.append(MissileAction())
+            if entity.get_modules_of_type(ModuleType.MINE_LAYER):
+                combat.append(MineAction())
+            if entity.get_modules_of_type(ModuleType.PROBE_LAUNCHER):
+                combat.append(ProbeAction())
+            if entity.get_modules_of_type(ModuleType.CAMOUFLAGE):
+                combat.append(CloakAction())
+            upg = getattr(entity, "upgrades", {})
+            if upg.get("jumps", 0) > 0:
+                combat.append(JumpAction())
+        # Menu shortcuts always at the END so index 0 is never a menu action
+        self._actions = combat + [OpenMenuAction(), ExitMenuAction()]
+        self._active_idx = min(self._active_idx, max(0, len(self._actions) - 1))
+        for a in self._actions:
+            a.tick()
 
     def get_active_action(self):
         if not self._actions: return None

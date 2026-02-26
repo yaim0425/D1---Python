@@ -1,0 +1,2133 @@
+{
+  "ship_name": "Explorer",
+  "save_name": "Explorer",
+  "seed": 789049,
+  "difficulty": "medium",
+  "play_time_seconds": 153.23333333334742,
+  "created": "2026-02-26 12:46",
+  "tick": 9194,
+  "settings": {
+    "colors": {
+      "background": [
+        0,
+        0,
+        0
+      ],
+      "enemy": [
+        220,
+        30,
+        30
+      ],
+      "player": [
+        30,
+        220,
+        30
+      ],
+      "positive": [
+        30,
+        220,
+        30
+      ],
+      "negative": [
+        0,
+        40,
+        30
+      ],
+      "neutral": [
+        160,
+        160,
+        160
+      ],
+      "info": [
+        255,
+        60,
+        220
+      ],
+      "grid": [
+        35,
+        35,
+        35
+      ]
+    },
+    "controls": {
+      "move_up": [
+        {
+          "type": "key",
+          "value": 119
+        },
+        {
+          "type": "key",
+          "value": 1073741906
+        }
+      ],
+      "move_down": [
+        {
+          "type": "key",
+          "value": 115
+        },
+        {
+          "type": "key",
+          "value": 1073741905
+        }
+      ],
+      "move_left": [
+        {
+          "type": "key",
+          "value": 97
+        },
+        {
+          "type": "key",
+          "value": 1073741904
+        }
+      ],
+      "move_right": [
+        {
+          "type": "key",
+          "value": 100
+        },
+        {
+          "type": "key",
+          "value": 1073741903
+        }
+      ],
+      "fire": [
+        {
+          "type": "key",
+          "value": 32
+        },
+        {
+          "type": "mouse",
+          "value": 1
+        }
+      ],
+      "confirm": [
+        {
+          "type": "key",
+          "value": 102
+        },
+        {
+          "type": "key",
+          "value": 13
+        }
+      ],
+      "zoom_in": [
+        {
+          "type": "mouse_wheel",
+          "value": 1
+        },
+        {
+          "type": "key",
+          "value": 61
+        }
+      ],
+      "zoom_out": [
+        {
+          "type": "mouse_wheel",
+          "value": -1
+        },
+        {
+          "type": "key",
+          "value": 45
+        }
+      ],
+      "zoom_reset": [
+        {
+          "type": "key_combo",
+          "value": [
+            1073742048,
+            48
+          ]
+        },
+        null
+      ],
+      "show_fps": [
+        {
+          "type": "key",
+          "value": 1073741885
+        },
+        null
+      ],
+      "show_grid": [
+        {
+          "type": "key",
+          "value": 1073741886
+        },
+        null
+      ],
+      "entity_menu": [
+        {
+          "type": "key",
+          "value": 101
+        },
+        null
+      ],
+      "exit_menu": [
+        {
+          "type": "key",
+          "value": 27
+        },
+        null
+      ],
+      "switch_entity": [
+        {
+          "type": "key",
+          "value": 9
+        },
+        null
+      ],
+      "action_scroll_prev": [
+        {
+          "type": "key_combo",
+          "value": [
+            1073742048,
+            -1
+          ]
+        },
+        null
+      ],
+      "action_scroll_next": [
+        {
+          "type": "key_combo",
+          "value": [
+            1073742048,
+            1
+          ]
+        },
+        null
+      ],
+      "action_1": [
+        {
+          "type": "key",
+          "value": 49
+        },
+        null
+      ],
+      "action_2": [
+        {
+          "type": "key",
+          "value": 50
+        },
+        null
+      ],
+      "action_3": [
+        {
+          "type": "key",
+          "value": 51
+        },
+        null
+      ],
+      "action_4": [
+        {
+          "type": "key",
+          "value": 52
+        },
+        null
+      ],
+      "action_5": [
+        {
+          "type": "key",
+          "value": 53
+        },
+        null
+      ],
+      "action_6": [
+        {
+          "type": "key",
+          "value": 54
+        },
+        null
+      ],
+      "action_7": [
+        {
+          "type": "key",
+          "value": 55
+        },
+        null
+      ],
+      "action_8": [
+        {
+          "type": "key",
+          "value": 56
+        },
+        null
+      ],
+      "action_9": [
+        {
+          "type": "key",
+          "value": 57
+        },
+        null
+      ]
+    },
+    "language": "es",
+    "sfx_volume": 0.8,
+    "music_volume": 0.5,
+    "autosave_minutes": 15,
+    "fullscreen": false
+  },
+  "camera": {
+    "cx": 0.0,
+    "cy": -8.0,
+    "zoom": 0.25
+  },
+  "controlled_entity_index": 0,
+  "groups": [
+    {
+      "group_id": 0,
+      "name": "Nature",
+      "defeated": false
+    },
+    {
+      "group_id": 1,
+      "name": "Player",
+      "defeated": false
+    },
+    {
+      "group_id": 2,
+      "name": "Enemy_0",
+      "defeated": false
+    }
+  ],
+  "ships": [
+    {
+      "entity_id": 2,
+      "group_id": 1,
+      "sector_x": 0,
+      "sector_y": 0,
+      "pos_x": 0,
+      "pos_y": -8,
+      "ship_name": "Explorer",
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 31,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 32,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 33,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 34,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 35,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 36,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 37,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 38,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 39,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 384,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -20,
+      "pos_y": -66,
+      "ship_name": "Ship_2",
+      "direction": 3,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 70,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 71,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 72,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 73,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 74,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 75,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 76,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 77,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 78,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 385,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -18,
+      "pos_y": -81,
+      "ship_name": "Ship_2",
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 79,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 80,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 81,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 82,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 83,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 84,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 85,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 86,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 87,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 386,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -20,
+      "pos_y": -82,
+      "ship_name": "Ship_2",
+      "direction": 2,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 88,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 89,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 90,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 91,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 92,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 93,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 94,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 95,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 96,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 387,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -16,
+      "pos_y": -74,
+      "ship_name": "Ship_2",
+      "direction": 2,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 97,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 98,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 99,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 100,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 101,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 102,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 103,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 104,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 105,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 388,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -20,
+      "pos_y": -78,
+      "ship_name": "Ship_2",
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 106,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 107,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 108,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 109,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 110,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 111,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 112,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 113,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 114,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 389,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -22,
+      "pos_y": -80,
+      "ship_name": "Ship_2",
+      "direction": 3,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 115,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 116,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 117,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 118,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 119,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 120,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 121,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 122,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 123,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 390,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -16,
+      "pos_y": -75,
+      "ship_name": "Ship_2",
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 124,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 125,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 126,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 127,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 128,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 129,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 130,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 131,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 132,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 391,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -19,
+      "pos_y": -79,
+      "ship_name": "Ship_2",
+      "direction": 1,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 133,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 134,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 135,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 136,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 137,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 138,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 139,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 140,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 141,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    },
+    {
+      "entity_id": 392,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -17,
+      "pos_y": -77,
+      "ship_name": "Ship_2",
+      "direction": 1,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "battle_timer": 0,
+      "jump_charges": 0,
+      "modules": {
+        "(-1, 0)": {
+          "module_id": 142,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 143,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 144,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 145,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 146,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 147,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 148,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 149,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 150,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      },
+      "upgrade_queue": {
+        "current": null
+      }
+    }
+  ],
+  "shipyards": [
+    {
+      "entity_id": 1,
+      "group_id": 1,
+      "sector_x": 0,
+      "sector_y": 0,
+      "pos_x": 0,
+      "pos_y": 0,
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "modules": {
+        "(-2, -2)": {
+          "module_id": 26,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": -2,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "minerals",
+          "capacity": 240.0,
+          "current": 120.0
+        },
+        "(-2, -1)": {
+          "module_id": 27,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": -1,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "metals",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 0)": {
+          "module_id": 28,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 0,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "metalloids",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 1)": {
+          "module_id": 29,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 1,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "nonmetals",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 2)": {
+          "module_id": 30,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 2,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "energy",
+          "capacity": 160.0,
+          "current": 80.0
+        },
+        "(-1, -2)": {
+          "module_id": 6,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, -1)": {
+          "module_id": 7,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 0)": {
+          "module_id": 8,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 1)": {
+          "module_id": 9,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 2)": {
+          "module_id": 10,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -2)": {
+          "module_id": 11,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 12,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 13,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 14,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 2)": {
+          "module_id": 15,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 16,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 17,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 18,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 19,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 20,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, -2)": {
+          "module_id": 21,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, -1)": {
+          "module_id": 22,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 0)": {
+          "module_id": 23,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 1)": {
+          "module_id": 24,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 2)": {
+          "module_id": 25,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      }
+    },
+    {
+      "entity_id": 3,
+      "group_id": 2,
+      "sector_x": 30,
+      "sector_y": -88,
+      "pos_x": -20,
+      "pos_y": -79,
+      "direction": 0,
+      "upgrades": {
+        "module_slots": 1,
+        "module_integrity": 1,
+        "shot_distance": 3,
+        "explosive_power": 0,
+        "probe_count": 0,
+        "mine_count": 0,
+        "camouflage": 0,
+        "storage": 1,
+        "energy_gen": 0,
+        "shield_gen": 0,
+        "mineral_processor": 0,
+        "surveillance": 5,
+        "repair_speed": 0,
+        "jumps": 0,
+        "conversion_list": 1
+      },
+      "in_battle": false,
+      "modules": {
+        "(-2, -2)": {
+          "module_id": 65,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": -2,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "minerals",
+          "capacity": 240.0,
+          "current": 120.0
+        },
+        "(-2, -1)": {
+          "module_id": 66,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": -1,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "metals",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 0)": {
+          "module_id": 67,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 0,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "metalloids",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 1)": {
+          "module_id": 68,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 1,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "nonmetals",
+          "capacity": 100.0,
+          "current": 50.0
+        },
+        "(-2, 2)": {
+          "module_id": 69,
+          "module_type": "storage",
+          "slot_row": -2,
+          "slot_col": 2,
+          "integrity": 11.0,
+          "max_integrity": 11.0,
+          "active": true,
+          "destroyed": false,
+          "resource_type": "energy",
+          "capacity": 160.0,
+          "current": 80.0
+        },
+        "(-1, -2)": {
+          "module_id": 45,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, -1)": {
+          "module_id": 46,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 0)": {
+          "module_id": 47,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 1)": {
+          "module_id": 48,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(-1, 2)": {
+          "module_id": 49,
+          "module_type": "empty",
+          "slot_row": -1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -2)": {
+          "module_id": 50,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, -1)": {
+          "module_id": 51,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 0)": {
+          "module_id": 52,
+          "module_type": "central",
+          "slot_row": 0,
+          "slot_col": 0,
+          "integrity": 1.0,
+          "max_integrity": 1.0,
+          "active": true,
+          "destroyed": false
+        },
+        "(0, 1)": {
+          "module_id": 53,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(0, 2)": {
+          "module_id": 54,
+          "module_type": "empty",
+          "slot_row": 0,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -2)": {
+          "module_id": 55,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, -1)": {
+          "module_id": 56,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 0)": {
+          "module_id": 57,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 1)": {
+          "module_id": 58,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(1, 2)": {
+          "module_id": 59,
+          "module_type": "empty",
+          "slot_row": 1,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, -2)": {
+          "module_id": 60,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": -2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, -1)": {
+          "module_id": 61,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": -1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 0)": {
+          "module_id": 62,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 0,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 1)": {
+          "module_id": 63,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 1,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        },
+        "(2, 2)": {
+          "module_id": 64,
+          "module_type": "empty",
+          "slot_row": 2,
+          "slot_col": 2,
+          "integrity": 0.0,
+          "max_integrity": 0.0,
+          "active": false,
+          "destroyed": false
+        }
+      }
+    }
+  ]
+}

@@ -255,5 +255,5 @@
   "sfx_volume": 0.8,
   "music_volume": 0.5,
   "autosave_minutes": 15,
-  "fullscreen": false
+  "fullscreen": true
 }

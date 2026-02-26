@@ -46,7 +46,10 @@ class PauseMenu:
 
     def _save(self):
         from saves.save_manager import SaveManager
-        SaveManager.save(self.game)
+        g = self.game
+        if not g.save_name:
+            g.save_name = (g.ship_name or "save").replace(" ", "_")
+        SaveManager.save(g)
 
     def _save_as(self):
         # Toggle save-as input

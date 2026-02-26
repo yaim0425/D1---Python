@@ -116,6 +116,8 @@ class CentralModule(ModuleBase):
 
     def get_color(self, game):
         from constants import GROUP_PLAYER
+        if game is None:
+            return (30, 220, 30) if self.owner.group_id == GROUP_PLAYER else (160, 60, 220)
         return game.settings.color("player") if self.owner.group_id == GROUP_PLAYER \
                else game.settings.color("info")
 
@@ -268,6 +270,10 @@ class StorageModule(ModuleBase):
     def update(self, game): pass
     def get_color(self, game):
         p = self.fill_pct
+        if game is None:
+            if p < 0.25: return (220, 30, 30)
+            if p > 0.75: return (30, 220, 30)
+            return (160, 160, 160)
         if p < 0.25:  return game.settings.color("negative")
         if p > 0.75:  return game.settings.color("positive")
         return game.settings.color("neutral")
@@ -374,5 +380,7 @@ _MODULE_CLASSES = {
 def create_module(mtype: str, owner, row: int, col: int, **kwargs):
     cls = _MODULE_CLASSES.get(mtype, EmptySlot)
     if mtype == ModuleType.STORAGE:
-        return cls(owner, row, col, kwargs.get("resource_type","minerals"))
+        return cls(owner, row, col, kwargs.get("resource_type", "minerals"))
+    if mtype == ModuleType.MULTIMODULE:
+        return cls(owner, row, col, kwargs.get("sub_modules", []))
     return cls(owner, row, col)

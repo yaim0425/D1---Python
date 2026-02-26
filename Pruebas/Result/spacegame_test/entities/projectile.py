@@ -135,6 +135,7 @@ class Mine(Projectile):
         if self.armed: self._check_trigger(game)
 
     def _check_trigger(self, game):
+        if game is None: return
         from constants import DIR_DELTA
         for dx, dy in DIR_DELTA.values():
             cx, cy = self.pos_x + dx, self.pos_y + dy
